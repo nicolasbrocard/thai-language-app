@@ -4,7 +4,7 @@ This document hands over **Phûut Thai**, a speaking-and-listening Thai course t
 
 - **Source code (public):** https://github.com/nicolasbrocard/thai-language-app
 - **Live original to try on your phone:** https://nicolasbrocard.github.io/thai-language-app/
-- Shared with the author's permission. Copy it, change it, make it yours.
+- MIT licensed (see `LICENSE`). Copy it, change it, make it yours; keep the licence file in your copy.
 
 It has two parts. **Part 1 is for you** (the human): accounts, getting the code, putting it online, installing it on a phone. **Part 2 is for Claude**: the full brief. You do not need to understand Part 2, only to hand it over.
 
