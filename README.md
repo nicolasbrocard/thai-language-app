@@ -31,3 +31,7 @@ Edit `src/` (`content.js` holds the whole course), then:
 ```bash
 node build.mjs
 ```
+
+## Building a version for another language
+
+See [HANDOVER.md](HANDOVER.md): a complete brief for cloning this app for another language pair with Claude.
